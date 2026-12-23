@@ -1,0 +1,2 @@
+# portfolio
+Professional portfolio of Shalini B, MCA student and software developer - projects, internships, certifications and skills.
